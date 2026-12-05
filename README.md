@@ -1,6 +1,6 @@
 # Yousef Shama
 
-Electronics and Communications Engineering graduate, 2025.
+Communications and Electronics Engineering graduate, 2025.
 
 I work on the step between a situation and a decision: taking a real-world problem, reducing it to a model, and building the system that acts on the answer.
 
